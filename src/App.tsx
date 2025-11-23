@@ -10,7 +10,9 @@ const App = () => {
         const newNumbers: number[] = [];
         for (let i = 0; i < 5; i++) {
             newNumbers.push(Math.floor(Math.random() * (36 - 5 + 1)) + 5);
+            console.log(newNumbers[i]);
         }
+        newNumbers.sort((a, b) => a - b);
         setNumbers(newNumbers);
     };
 
